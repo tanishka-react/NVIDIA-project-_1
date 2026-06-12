@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+venv/rmdir /s /q .git
